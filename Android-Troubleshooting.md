@@ -1,6 +1,6 @@
 This is the main page for Android troubleshooting. Please see the list below for the issue most similar to yours and go to the relevant pages for more information.
 
-**Android Studio**
+## Android Studio
 See the main page for Android Studio issues. 
 Common Problems:
 * Project will not compile
@@ -9,7 +9,7 @@ Common Problems:
 * Issues with importing FTCAppMaster
 
 
-**Android Connection/Driver Station**
+## Android Connection/Driver Station
 
 See the main page for driver station issues.
 Common Problems:
