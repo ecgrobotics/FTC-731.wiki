@@ -1,0 +1,1 @@
+Here we will address some common problems teams face when attempting to run the robot using the Android phones. This is not intended to be a setup tutorial, rather it should serve as a troubleshooting page after the system has been configured.
