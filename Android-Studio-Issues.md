@@ -11,10 +11,10 @@ This can happen for several reasons:
     3. Once both of these have been installed, open the Android Studio Project and ensure that the project has been configured to use the proper version of Android. 
         1. Go to Project Structure (CTRL+ALT+SHIFT+S or see the image below)
 <br>
-            ![Project Structure](https://raw.githubusercontent.com/adwiii/FTC-731/5262c15b87f927306e0c3d0d2f162dedc271f9bc/WikiDocs/Android%20Studio%20Help/Project%20Structure.png)
+            ![Project Structure](https://github.com/ecgrobotics/FTC-731/blob/master/WikiDocs/Android%20Studio%20Help/Project%20Structure.png)
         2. At the screen displayed, under the 'Compile SdK Version' drop down menu, ensure that the API version that you installed in above is selected and hit apply. (See image below)
 <br>
-            ![Project Structure Popup](https://raw.githubusercontent.com/adwiii/FTC-731/5262c15b87f927306e0c3d0d2f162dedc271f9bc/WikiDocs/Android%20Studio%20Help/Project%20Structure%20Popup.png)
+            ![Project Structure Popup](https://github.com/ecgrobotics/FTC-731/blob/master/WikiDocs/Android%20Studio%20Help/Project%20Structure%20Popup.png)
             - Some teams will find that a Java API version (1.7 or 1.8) will appear in this drop down as well, or even be selected by default. This will not work, and will cause the errors mentioned above. This is sometimes confusing, as much of the Java code used in the project will compile properly; however, any code that uses Android libraries will display errors. This can cause the error to be hidden to the team if the code they are editing does not generate these errors.
 <br><br>
 * The project is missing some of the *FTC* files.
